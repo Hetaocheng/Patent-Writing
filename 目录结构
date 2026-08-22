@@ -1,0 +1,27 @@
+Patent-Writing/
+│
+├── SKILL.md
+├── README.md
+│
+├── references/
+│   ├── cnipa_writing_rules.md
+│   ├── invention_patent_structure.md
+│   ├── utility_model_structure.md
+│   ├── claim_drafting_rules.md
+│   └── quality_checklist.md
+│
+├── templates/
+│   ├── invention_patent_template.md
+│   ├── utility_model_template.md
+│   ├── technical_disclosure_template.md
+│   └── claims_template.md
+│
+├── workflows/
+│   ├── invention_workflow.md
+│   ├── utility_model_workflow.md
+│   └── patent_review_workflow.md
+│
+└── examples/
+    ├── mechanical_example.md
+    ├── electronic_example.md
+    └── software_example.md
